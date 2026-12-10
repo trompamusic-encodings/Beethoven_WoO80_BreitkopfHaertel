@@ -4810,7 +4810,7 @@
                                     <note xml:id="note-0000001174080737" dur="16" oct="4" pname="a" stem.dir="down" accid.ges="f"/>
                                     <note xml:id="note-0000000013937450" dur="16" oct="4" pname="g" stem.dir="down"/>
                                  </tuplet>
-                                 <tuplet xml:id="tuplet-0000000045777507" num="3" numbase="3" num.place="above" bracket.visible="false" num.format="count">
+                                 <tuplet xml:id="tuplet-0000000045777507" num="3" numbase="2" num.place="above" bracket.visible="false" num.format="count">
                                     <note xml:id="note-0000000724797600" dur="16" oct="4" pname="a" stem.dir="down" accid.ges="f"/>
                                     <note xml:id="note-0000001692939342" dur="16" oct="4" pname="g" stem.dir="down"/>
                                     <note xml:id="note-0000001114195157" dur="16" oct="4" pname="a" stem.dir="down" accid.ges="f"/>
